@@ -1,0 +1,3 @@
+struct Sqlite3Parser {
+
+}
